@@ -1,0 +1,6 @@
+{
+  "name": "Druto MCQ Studio",
+  "description": "Upload photos of guidebook MCQ pages in Bangla or English and practice them one by one in a fast, distraction-free Druto Practice loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
